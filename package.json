@@ -1,0 +1,14 @@
+{
+  "name": "certx",
+  "version": "1.0.0",
+  "description": "CertX - Certificate Verification System",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "start-backend": "cd server && npm run dev",
+    "start-frontend": "cd client && npm run dev",
+    "seed": "cd server && node seed.js"
+  },
+  "keywords": ["certificate", "verification", "blockchain"],
+  "author": "",
+  "license": "MIT"
+}
